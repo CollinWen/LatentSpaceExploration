@@ -1,0 +1,33 @@
+{
+    "dataset_name": "The Met Fine Arts Collection",
+    "filename": "data/FineArts_augmented.csv",
+    "embed_filename": "data/FineArts_drl_ft_embeds.npy",
+    "features": {
+        "realism/abstract": {
+            "description": "Higher values represent highly realistic artwork, where as more negative values represent highly abstract artwork.",
+            "dim": 0
+        },
+        "spiritual/secular": {
+            "description": "Higher values represent spiritual significant artwork, whereas more negative values represent secular artwork.",
+            "dim": 1
+        },
+        "traditional/innovative": {
+            "description": "Higher values represent art using traditional methods, while more negative values represent innovative art that deviates from norms of the time.",
+            "dim": 2
+        }
+    },
+    "embed_columns": "Description",
+    "info_columns": [
+        "Title",
+        "Link",
+        "Classification",
+        "Date",
+        "Description"
+    ],
+    "img_cache": "data/ArtworkImages.json",
+    "vis_columns": [
+        "Classification",
+        "year"
+    ],
+    "embedding_size": 384
+} 

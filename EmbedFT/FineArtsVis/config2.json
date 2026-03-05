@@ -1,0 +1,57 @@
+{
+    "dataset_name": "Quarterly Earnings Transcripts",
+    "filename": "data/RiskVis.csv",
+    "embed_filename": "data/RiskEmbeds.npy",
+    "features": {
+        "Revenue Growth": {
+            "description": "This attribute should measure the consistency and acceleration of top-line growth over time. -1 indicates very poor growth (stagnation or shrinkage), while 1 indicates extremely positive growth expected",
+            "dim": 0
+        },
+        "Profitability Efficiency": {
+            "description": "This attribute should measure the financial state of the company, factors including margin metrics (gross, operating, net) to reflect pricing power and cost control. -1 indicates little to no control of profitability and pricing, 1 indicates total control of pricing and immaculate margins.",
+            "dim": 1
+        },
+        "Financial Sustainibility": {
+            "description": "This attribute measures the control over cashflow, debt, and liquidity. This includes operational costs, reinvestment capacity, debt levels, EBITA, liquidity buffer. -1 indicates extremely poor condition of company financials and short runway (headed towards bankruptcy), 1 indicates highly stable financials, minimal risk from debt, and very strong cashflow and liquidity buffers for full protection.",
+            "dim": 2
+        },
+        "Management Reliability": {
+            "description": "This attribute measures the quality of management and how credible the sound. Also factors in the state of governance (board independence, shareholder alignment). -1 indicates extreme turmoil and turnover/leadership changes, while 1 indicates strong consistent leadership with unanimous agreement on direction of the company.",
+            "dim": 3
+        },
+        "Competitive Strength": {
+            "description": "Indicates strength of the brand and long-term defensibility. Factors in the brand, intellectual property, and scale. -1 indicates a rapidly weakening brand that is losing out on its competitors, while 1 indicates a company dominating market share and having a major brand presence.",
+            "dim": 4
+        },
+        "Operation Resilience": {
+            "description": "Indicates sensitivity to supply chain, input costs, or capacity shocks. -1 indicates major vulnerabilities or dependencies that could have catostrophic impact on the company, while 1 indicates extreme consistency and imperviousness towards any foreseeable obstacles.",
+            "dim": 5
+        },
+        "Regulatory Risk": {
+            "description": "Indicates potential risk of litigation, fines, or any legal-exposure. -1 indicates being overwhelmed with legal issues that or signficantly weighing down on the company, while 1 indicates absolutely no ongoing legal issues known of.",
+            "dim": 6
+        },
+        "Macro Sensitivity": {
+            "description": "Indicates exposure to macronomic effects and trends. This could include interest rates, inflation, FX, commodity prices, and general global consumer trends and changes. -1 indicates severe exposure to upcoming changes or conditions in global economy, 1 indicates abolutely no impact from external factors.",
+            "dim": 7
+        },
+        "Customer Base": {
+            "description": "Indicates concentration of customer base and dependence on singular groups/companies on profit. -1 indicates absolute dependence on key customers or populations, while 1 indicates widely diversified customers that cannot individually alter sales.",
+            "dim": 8
+        },
+        "Growth Opportunities": {
+            "description": "Indicates new developements in company products, R&D, and other new prospects to reach new markets or expand in existing domains. -1 indicates absolutely no innovation or development being done, while 1 indicates completely revoluationary products in the making that will change the landscape of the company.",
+            "dim": 9
+        }
+    },
+    "embed_columns": "transcript",
+    "info_columns": [
+        "Transcript Info"
+    ],
+    "img_cache": "data/CompanyIcons.json",
+    "vis_columns": [
+        "beta",
+        "Beta Category"
+    ],
+    "embedding_size": 10
+} 
